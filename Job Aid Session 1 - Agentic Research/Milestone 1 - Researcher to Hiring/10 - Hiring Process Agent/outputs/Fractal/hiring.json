@@ -1,0 +1,113 @@
+{
+  "company_name": "Fractal",
+  "job_role_details": [
+    {
+      "opportunity_type": "Employment",
+      "role_title": "Software Development Engineer",
+      "role_category": "SDE",
+      "job_description": "Design, develop, and test software applications",
+      "compensation": "CTC",
+      "ctc_or_stipend": 1800000.0,
+      "bonus": "10% of CTC",
+      "benefits_summary": "Health insurance, retirement plan, paid time off",
+      "hiring_rounds": [
+        {
+          "round_number": 1,
+          "round_name": "Online Coding Test",
+          "round_category": "Coding Test",
+          "evaluation_type": "Technical",
+          "assessment_mode": "Online",
+          "skill_sets": [
+            {
+              "skill_set_code": "COD",
+              "typical_questions": "Write a program to reverse a linked list; Implement a binary search algorithm; Find the maximum element in an array?"
+            },
+            {
+              "skill_set_code": "DSA",
+              "typical_questions": "Find the middle element of a linked list; Implement a stack using an array; Find the maximum subarray sum?"
+            },
+            {
+              "skill_set_code": "APTI",
+              "typical_questions": "Solve a logical reasoning puzzle; Find the pattern in a series of numbers; Solve a verbal reasoning question?"
+            }
+          ]
+        },
+        {
+          "round_number": 2,
+          "round_name": "Technical Interview",
+          "round_category": "Interview",
+          "evaluation_type": "Technical",
+          "assessment_mode": "On Campus",
+          "skill_sets": [
+            {
+              "skill_set_code": "COD",
+              "typical_questions": "Explain the concept of inheritance in object-oriented programming; Write a program to find the maximum element in a binary search tree; Implement a recursive function to solve the tower of Hanoi problem?"
+            },
+            {
+              "skill_set_code": "OOD",
+              "typical_questions": "Design a class to represent a bank account; Explain the concept of polymorphism in object-oriented programming; Design a system to manage a library?"
+            },
+            {
+              "skill_set_code": "SYSD",
+              "typical_questions": "Explain the concept of deadlocks in operating systems; Design a system to manage a cache; Explain the concept of virtual memory?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "opportunity_type": "Internship",
+      "role_title": "Data Analyst Intern",
+      "role_category": "Data_Analyst",
+      "job_description": "Analyze data to gain insights and inform business decisions",
+      "compensation": "Stipend",
+      "ctc_or_stipend": 25000.0,
+      "bonus": null,
+      "benefits_summary": "Paid time off, access to company resources",
+      "hiring_rounds": [
+        {
+          "round_number": 1,
+          "round_name": "Aptitude Test",
+          "round_category": "Aptitude",
+          "evaluation_type": "Technical",
+          "assessment_mode": "Online",
+          "skill_sets": [
+            {
+              "skill_set_code": "APTI",
+              "typical_questions": "Solve a logical reasoning puzzle; Find the pattern in a series of numbers; Solve a verbal reasoning question?"
+            },
+            {
+              "skill_set_code": "COD",
+              "typical_questions": "Write a program to find the maximum element in an array; Implement a binary search algorithm; Find the middle element of a linked list?"
+            },
+            {
+              "skill_set_code": "SQL",
+              "typical_questions": "Write a SQL query to find the maximum value in a column; Implement a join operation; Find the average value in a column?"
+            }
+          ]
+        },
+        {
+          "round_number": 2,
+          "round_name": "Technical Interview",
+          "round_category": "Interview",
+          "evaluation_type": "Technical",
+          "assessment_mode": "On Campus",
+          "skill_sets": [
+            {
+              "skill_set_code": "DSA",
+              "typical_questions": "Find the maximum subarray sum; Implement a stack using an array; Find the minimum element in a binary search tree?"
+            },
+            {
+              "skill_set_code": "AI",
+              "typical_questions": "Explain the concept of machine learning; Implement a simple neural network; Explain the concept of deep learning?"
+            },
+            {
+              "skill_set_code": "COMM",
+              "typical_questions": "Explain a technical concept to a non-technical audience; Write a report on a technical topic; Present a technical idea to a group?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

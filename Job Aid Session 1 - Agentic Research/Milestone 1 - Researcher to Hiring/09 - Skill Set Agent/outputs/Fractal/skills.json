@@ -1,0 +1,77 @@
+{
+  "company_name": "Fractal",
+  "skill_sets": [
+    {
+      "skill_area": "coding",
+      "level": 7,
+      "proficiency_code": "EV",
+      "rationale": "Fractal expects candidates to evaluate and justify their coding decisions during interviews."
+    },
+    {
+      "skill_area": "data_structures_and_algorithms",
+      "level": 8,
+      "proficiency_code": "AS",
+      "rationale": "Fractal assesses candidates' ability to analyze and compare different data structures and algorithms."
+    },
+    {
+      "skill_area": "object_oriented_programming_and_design",
+      "level": 6,
+      "proficiency_code": "AP",
+      "rationale": "Fractal looks for candidates who can apply object-oriented programming principles to design and implement solutions."
+    },
+    {
+      "skill_area": "aptitude_and_problem_solving",
+      "level": 5,
+      "proficiency_code": "CU",
+      "rationale": "Fractal evaluates candidates' conceptual understanding of problem-solving strategies and aptitude."
+    },
+    {
+      "skill_area": "communication_skills",
+      "level": 4,
+      "proficiency_code": "CU",
+      "rationale": "Fractal expects candidates to demonstrate basic communication skills, defining and explaining technical concepts."
+    },
+    {
+      "skill_area": "ai_native_engineering",
+      "level": 9,
+      "proficiency_code": "CR",
+      "rationale": "Fractal seeks candidates who can create and design innovative AI solutions, optimizing under novel constraints."
+    },
+    {
+      "skill_area": "devops_and_cloud",
+      "level": 8,
+      "proficiency_code": "AS",
+      "rationale": "Fractal assesses candidates' ability to analyze and compare different DevOps and cloud computing approaches."
+    },
+    {
+      "skill_area": "sql_and_design",
+      "level": 6,
+      "proficiency_code": "AP",
+      "rationale": "Fractal looks for candidates who can apply SQL and database design principles to implement solutions."
+    },
+    {
+      "skill_area": "software_engineering",
+      "level": 7,
+      "proficiency_code": "EV",
+      "rationale": "Fractal expects candidates to evaluate and justify their software engineering decisions and design choices."
+    },
+    {
+      "skill_area": "system_design_and_architecture",
+      "level": 9,
+      "proficiency_code": "CR",
+      "rationale": "Fractal seeks candidates who can create and design complex systems, optimizing under novel constraints."
+    },
+    {
+      "skill_area": "computer_networking",
+      "level": 5,
+      "proficiency_code": "CU",
+      "rationale": "Fractal evaluates candidates' conceptual understanding of computer networking fundamentals."
+    },
+    {
+      "skill_area": "operating_system",
+      "level": 6,
+      "proficiency_code": "AP",
+      "rationale": "Fractal looks for candidates who can apply operating system concepts to implement and troubleshoot solutions."
+    }
+  ]
+}
